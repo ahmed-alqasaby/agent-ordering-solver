@@ -1,0 +1,7 @@
+solver
+*.o
+*.s
+res/
+suite*/
+tools/base0
+tools/score
