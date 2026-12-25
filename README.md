@@ -16,7 +16,7 @@ The solver works on the log of the score, `log(Q + gain) - 0.002 * risk - cost /
 
 ## How the solver works
 
-![Time budget](docs/time_budget.png)
+![Time spent vs points earned](docs/time_budget.png)
 
 1. **Build.** Greedy orders, a budget repair loop, and an exact DP that finishes narrow tests outright.
 2. **Re-guide.** A Hungarian assignment relaxation gives each link a "fair price". Links far below their price are where the search should strike.
@@ -48,6 +48,9 @@ Full log with each hypothesis: [docs/experiments.md](docs/experiments.md).
 ## Why it stopped improving
 
 So I stopped building and measured instead ([docs/diagnosis.md](docs/diagnosis.md)):
+
+![Gain over time](docs/gain_over_time.png)
+
 
 - **83%** of the improvement comes in the first **0.1 s**; the last 70% of the clock adds about 1%.
 - The search is not stuck: almost every route it visits is new, and climb rarely undoes a kick.

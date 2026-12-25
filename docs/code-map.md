@@ -28,7 +28,9 @@ Lines refer to `solver.cpp` in this repository. Stages are listed in the order t
 
 ## Time schedule (main branch)
 
-![Time budget](time_budget.png)
+![Time spent vs points earned](time_budget.png)
+
+The table gives the deadlines as fractions of the time limit. Stages that finish early hand their time to the next one, so the chart above shows the measured times.
 
 | Fraction of the limit | Stage |
 | --- | --- |
